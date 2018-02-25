@@ -57,3 +57,11 @@ Shows the interaction between critic and review and thus movie
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/System%20to%20API%20Sequence%20Diagram.jpg)
 
 P.S.: Movie here refers to a feature film or series.
+
+Users: Fan, Critic, Admin, Anonymous User.
+Domain Objects: Movie, Review, Actor.
+A relation between users: Fan follows Critic, Critic follows Critic.
+A relation between domain objects: Movies have zero or more Reviews. Actors can be associated with one or more Movies.
+A relation between users and domain objects: Critic writes Review for a Movie. Fans likes Movies.
+At least one one to many relation: Movies have Reviews. Movies has Actors.
+At least one many to many relation: Critic reviews many movies and a movie is reviewed by many critics.
