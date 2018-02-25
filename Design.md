@@ -1,4 +1,4 @@
-Class Diagram:
+_**Class Diagram:**_
 
 A user of the online movie database and social network can refer to any one of the below:
 1. Fan
@@ -25,7 +25,7 @@ _**An Anonymous user can:**_
 
 Movies have actors and reviews associated with it. If a movie is deleted, so are all of its reviews. However, actors in those movie are not deleted as the same actors can be starring in some other movie(s).
 
-Sequence Diagrams:
+_**Sequence Diagrams:**_
 
 1. Users to users: Shows the interaction between a fan and a critic and between critics
 
