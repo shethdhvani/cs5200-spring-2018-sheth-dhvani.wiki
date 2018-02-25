@@ -18,8 +18,11 @@ For getting the information for a movie, OMDb API will be used. The OMDb API is 
 
 For example: 
 http://www.omdbapi.com/?s=gone%20with%20the%20wind&apikey=xxxxxxxx
+
 This results in retrieving all the movies with the title as "Gone with the wind". The results will be displayed to the user. For getting detailed information about a particular movie obtained in the result, the user can click on the movie title displayed. On the click, another REST API call will be made as below:
+
 http://www.omdbapi.com/?t=gone%20with%20the%20wind&apikey=xxxxxxxx
+
 This results in getting the information only about that particular movie
 
 If the IMDb Id for a movie is known, then there will be a option to search based on this Id. A REST API call as below will be used to get information about the movie based on IMDb Id:
