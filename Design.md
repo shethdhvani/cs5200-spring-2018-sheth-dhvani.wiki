@@ -36,9 +36,13 @@ MovieType and Genre are enumerations.
 
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20User%20Sequence%20Diagram.jpg)
 
-2. Users to domain objects: Shows the interaction between a critic and review, movies; and between fan and movie
+2. Users to domain objects: 
+
+Shows the interaction between a critic and review, movies
 
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20Domain%20Sequence%20Diagram%201.jpg)
+
+Shows the interaction between a fan and movie
 
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20Domain%20Sequence%20Diagram%202.jpg)
 
