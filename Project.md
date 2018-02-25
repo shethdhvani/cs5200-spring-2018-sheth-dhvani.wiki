@@ -22,7 +22,7 @@ This results in retrieving all the movies with the title as "Gone with the wind"
 http://www.omdbapi.com/?t=gone%20with%20the%20wind&apikey=xxxxxxxx
 This results in getting the information only about that particular movie
 
-If the Imdb Id for a movie is known, then there will be a option to search based on this Id. A REST API call as below will be used to get information about the movie based on Imdb Id:
+If the IMDb Id for a movie is known, then there will be a option to search based on this Id. A REST API call as below will be used to get information about the movie based on IMDb Id:
 http://www.omdbapi.com/?i=tt0083658&apikey=xxxxxxxx
 
 
