@@ -14,7 +14,7 @@ As a critic, you can write a review for a movie and give a rating to it. You can
 
 As an admin, you can create/view/update/delete fans, critics, movies, reviews, actors. You can also create/view/update/delete movie types and genres.
 
-For getting the information for a movie, OMDb API will be used. The OMDb API is a RESTful web service to obtain movie information. When a user is searching for a movie information, a REST API call will be made using the API key and the query terms.
+For getting the information for a movie, OMDb API will be used (http://www.omdbapi.com/). The OMDb API is a RESTful web service to obtain movie information. When a user is searching for a movie information, a REST API call will be made using the API key and the query terms.
 
 For example: 
 http://www.omdbapi.com/?s=gone%20with%20the%20wind&apikey=xxxxxxxx
@@ -24,7 +24,7 @@ This results in retrieving all the movies with the title as "Gone with the wind"
 
 http://www.omdbapi.com/?t=gone%20with%20the%20wind&apikey=xxxxxxxx
 
-This results in getting the information only about that particular movie
+This results in getting the information only about that particular movie.
 
 If the IMDb Id for a movie is known, then there will be a option to search based on this Id. A REST API call as below will be used to get information about the movie based on IMDb Id:
 http://www.omdbapi.com/?i=tt0083658&apikey=xxxxxxxx
