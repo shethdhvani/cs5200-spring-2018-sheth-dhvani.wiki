@@ -1,4 +1,4 @@
-_**Class Diagram:**_
+## Class Diagram:
 
 A user of the online movie database and social network can refer to any one of the below:
 1. Fan
@@ -25,7 +25,10 @@ _**An Anonymous user can:**_
 
 Movies have actors and reviews associated with it. If a movie is deleted, so are all of its reviews. However, actors in those movie are not deleted as the same actors can be starring in some other movie(s).
 
-_**Sequence Diagrams:**_
+Movie type and Genre are enumerations.
+
+
+## Sequence Diagrams:
 
 1. Users to users: Shows the interaction between a fan and a critic and between critics
 
@@ -34,3 +37,6 @@ _**Sequence Diagrams:**_
 3. Domain objects to domain objects: Movies are associated with reviews and actors. Shows the interaction between critic and review and thus movie
 
 4. System to API: Shows the interaction between system and API
+
+
+P.S.: Movie here refers to film or series.
