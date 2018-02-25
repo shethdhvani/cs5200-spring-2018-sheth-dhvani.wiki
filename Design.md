@@ -39,4 +39,4 @@ Movie type and Genre are enumerations.
 4. System to API: Shows the interaction between system and API
 
 
-P.S.: Movie here refers to film or series.
+P.S.: Movie here refers to a feature film or series.
