@@ -18,6 +18,7 @@ For getting the information for a movie, OMDb API will be used. The OMDb API is 
 
 For example: 
 http://www.omdbapi.com/?s=gone%20with%20the%20wind&apikey=xxxxxxxx
+(xxxxxxxx has to be replaced with an actual OMDb API key. The key can be obtained by signing up and its free for up to 1000 requests a day).
 
 This results in retrieving all the movies with the title as "Gone with the wind". The results will be displayed to the user. For getting detailed information about a particular movie obtained in the result, the user can click on the movie title displayed. On the click, another REST API call will be made as below:
 
