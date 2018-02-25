@@ -46,7 +46,9 @@ Shows the interaction between a fan and movie
 
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20Domain%20Sequence%20Diagram%202.jpg)
 
-3. Domain objects to domain objects: Movies are associated with reviews and actors. Shows the interaction between critic and review and thus movie
+3. Domain objects to domain objects: Movies are associated with reviews and actors. 
+
+Shows the interaction between critic and review and thus movie
 
 ![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/Domain%20to%20Domain%20Sequence%20Diagram.jpg)
 
