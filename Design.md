@@ -1,5 +1,7 @@
 ## Class Diagram:
 
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/Class%20Diagram.jpg)
+
 A user of the online movie database and social network can refer to any one of the below:
 1. Fan
 2. Critic
@@ -32,11 +34,20 @@ Movie type and Genre are enumerations.
 
 1. Users to users: Shows the interaction between a fan and a critic and between critics
 
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20User%20Sequence%20Diagram.jpg)
+
 2. Users to domain objects: Shows the interaction between a critic and review, movies; and between fan and movie
+
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20Domain%20Sequence%20Diagram%201.jpg)
+
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/User%20to%20Domain%20Sequence%20Diagram%202.jpg)
 
 3. Domain objects to domain objects: Movies are associated with reviews and actors. Shows the interaction between critic and review and thus movie
 
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/Domain%20to%20Domain%20Sequence%20Diagram.jpg)
+
 4. System to API: Shows the interaction between system and API
 
+![](https://github.com/shethdhvani/cs5200-spring-2018-sheth-dhvani/blob/master/System%20to%20API%20Sequence%20Diagram.jpg)
 
 P.S.: Movie here refers to a feature film or series.
