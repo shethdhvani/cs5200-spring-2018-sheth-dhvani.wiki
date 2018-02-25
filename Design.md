@@ -9,14 +9,15 @@ A user of the online movie database and social network can refer to any one of t
 4. Anonymous user (not shown in class diagram as no information about this user needs to be stored)
 
 _**A Fan can:**_
-* Search for a movie and view information related to it (detailed information and reviews)
+* Search for a movie and view information related to it (detailed information and all reviews)
 * Like one or more movies
 * Follow one or more critics
 
 _**A Critic can:**_
-* Search for a movie and view information related to it
-* Create/view/update/delete one or more reviews for one or more movies
-* Follow other one or more critics
+* Search for a movie and view information related to it (detailed information and all reviews)
+* Create one or more reviews for one or more movies
+* Update/delete one or more reviews for one or more movies that are created by self
+* Follow one or more other critics
 
 _**An Admin can:**_
 * Create/view/update/delete one or more fans, critics, reviews, movies, actors
