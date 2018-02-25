@@ -30,7 +30,7 @@ Thus we have Fan, Critic and Admin classes that are specialized classes of Perso
 
 Movies have actors and reviews associated with it. If a movie is deleted, so are all of its reviews. Thus, this is shown as composition in the class diagram. However, actors in those movie are not deleted as the same actors can be starring in some other movie(s). Thus, this is shown as aggregation in the class diagram.
 
-There is an association between Fan and Critic describes as follows as Fan can follow Critic. There is a self reference in the form of Critic can follow another Critic. A Fan is associated with Movie in the form of 'likes' i.e. a Fan can like a Movie. A Critic is associated with a Movie in the form of 'writes' i.e. a Critic writes a Review for a Movie. 
+There is an association between Fan and Critic described as 'follows' as Fan can follow Critic. There is a self reference in the form of Critic can 'follow' another Critic. A Fan is associated with Movie in the form of 'likes' i.e. a Fan can like a Movie. A Critic is associated with a Movie in the form of 'writes' i.e. a Critic writes a Review for a Movie. 
 
 MovieType and Genre are enumerations.
 
