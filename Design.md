@@ -9,13 +9,13 @@ A user of the online movie database and social network can refer to any one of t
 4. Anonymous user (not shown in class diagram as no information about this user needs to be stored)
 
 _**A Fan can:**_
-* Search for a movie and view information related to it
+* Search for a movie and view information related to it (detailed information and reviews)
 * Like one or more movies
 * Follow one or more critics
 
 _**A Critic can:**_
 * Search for a movie and view information related to it
-* Create/update/delete one or more reviews for one or more movies
+* Create/view/update/delete one or more reviews for one or more movies
 * Follow other one or more critics
 
 _**An Admin can:**_
@@ -63,5 +63,5 @@ Domain Objects: Movie, Review, Actor.
 A relation between users: Fan follows Critic, Critic follows Critic.
 A relation between domain objects: Movies have zero or more Reviews. Actors can be associated with one or more Movies.
 A relation between users and domain objects: Critic writes Review for a Movie. Fans likes Movies.
-At least one one to many relation: Movies have Reviews. Movies has Actors.
-At least one many to many relation: Critic reviews many movies and a movie is reviewed by many critics.
+One to many relation: Movies have Reviews. Movies has Actors.
+Many to many relation: Critic reviews many movies and a movie is reviewed by many critics.
