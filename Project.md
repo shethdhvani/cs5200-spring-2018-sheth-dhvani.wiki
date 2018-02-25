@@ -16,4 +16,4 @@ As an admin, you can create/view/update/delete fans, critics, movies, reviews, a
 
 For getting the information for a movie, OMDB API will be used.
 
-P.S.: Movie here refers to a feature film or a series
+P.S.: Movie here refers to a feature film or series.
