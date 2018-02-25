@@ -58,10 +58,10 @@ Shows the interaction between critic and review and thus movie
 
 P.S.: Movie here refers to a feature film or series.
 
-Users: Fan, Critic, Admin, Anonymous User.
-Domain Objects: Movie, Review, Actor.
-A relation between users: Fan follows Critic, Critic follows Critic.
-A relation between domain objects: Movies have zero or more Reviews. Actors can be associated with one or more Movies.
-A relation between users and domain objects: Critic writes Review for a Movie. Fans likes Movies.
-One to many relation: Movies have Reviews. Movies has Actors.
-Many to many relation: Critic reviews many movies and a movie is reviewed by many critics.
+* Users: Fan, Critic, Admin, Anonymous User.
+* Domain Objects: Movie, Review, Actor.
+* A relation between users: Fan follows Critic, Critic follows Critic.
+* A relation between domain objects: Movies have zero or more Reviews. Actors can be associated with one or more Movies.
+* A relation between users and domain objects: Critic writes Review for a Movie. Fans likes Movies.
+* One to many relation: Movies have Reviews. Movies has Actors.
+* Many to many relation: Critic reviews many movies and a movie is reviewed by many critics.
