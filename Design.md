@@ -4,6 +4,7 @@ A user of the online movie database and social network can refer to any one of t
 1. Fan
 2. Critic
 3. Admin
+4. Anonymous user (not shown in class diagram as no information about this user needs to be stored)
 
 _**A Fan can:**_
 * Search for a movie and view information related to it
@@ -19,5 +20,17 @@ _**An Admin can:**_
 * Create/view/update/delete one or more fans, critics, reviews, movies, actors
 * Create/view/update/delete movie types (film, series) and genres
 
+_**An Anonymous user can:**_
+* View information about a movie and its reviews
+
 Movies have actors and reviews associated with it. If a movie is deleted, so are all of its reviews. However, actors in those movie are not deleted as the same actors can be starring in some other movie(s).
 
+Sequence Diagrams:
+
+1. Users to users: Shows the interaction between a fan and a critic and between critics
+
+2. Users to domain objects: Shows the interaction between a critic and review, movies; and between fan and movie
+
+3. Domain objects to domain objects: Movies are associated with reviews and actors. Shows the interaction between critic and review and thus movie
+
+4. System to API: Shows the interaction between system and API
