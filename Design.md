@@ -27,7 +27,7 @@ _**An Anonymous user can:**_
 
 Movies have actors and reviews associated with it. If a movie is deleted, so are all of its reviews. However, actors in those movie are not deleted as the same actors can be starring in some other movie(s).
 
-Movie type and Genre are enumerations.
+MovieType and Genre are enumerations.
 
 
 ## Sequence Diagrams:
